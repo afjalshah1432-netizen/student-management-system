@@ -1,0 +1,35 @@
+.feedback-from{
+    margin-top: 100px;
+    margin-left:400px;
+    background-color: rgb(162, 188, 250);
+    height: 600px;
+    width: 800px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 80px 100px;
+}
+.feedback-from h1{
+    text-align: center;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+.feedback-from label{
+    text-transform: capitalize;
+}
+.feedback-from select{
+    height: 35px;
+    border:none;
+    border-radius: 5px;
+}
+.feedback-from button{
+    margin-top: 10px;
+    height: 35px;
+}
+.feedback-from button:hover{
+    background-color: navy;
+    cursor: pointer;
+}
+.feedback-from button:active{
+    background-color: blue;
+}

@@ -1,0 +1,32 @@
+.students-container{
+    height: auto;
+    width: 1000px;
+    margin-left:400px;
+    flex-direction: column;
+    background-color: rgb(177, 211, 250);
+    margin-top: 100px;
+    padding: 30px 100px;
+    border-radius: 20px;
+}
+.students-container .input-box{
+    text-align: center;
+    text-transform: capitalize;
+}
+.students-container .input-box input{
+    height: 35px;
+    width: 400px;
+    border-radius: 5px;
+    border: none;
+    padding: 0 10px;
+}
+.student-data{
+    display: flex;
+    justify-content: center;
+    gap:150px;
+    align-items: center;
+    background-color: rgb(218, 238, 255);
+    border-radius: 20px;
+    padding: 50px;
+    box-shadow: 0 0 1px black;
+    margin-top: 20px;
+}

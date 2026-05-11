@@ -1,0 +1,57 @@
+.error-page{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.error-page h1{
+    text-transform: capitalize;
+}
+button {
+    background-color: blue;
+    color:white;
+    border: none;
+    border-radius: 5px;
+    text-transform: capitalize;
+    font-size: 18px;
+}
+input{
+     height: 35px;
+    border:none;
+    border-radius: 5px;
+    padding: 10px;
+}
+.result{
+    color:green;
+    text-shadow: 0 0 2px green;
+    text-transform: capitalize;
+    animation: moveResult 0.3s ease 5 infinite;
+}
+@keyframes moveResult {
+    0%{
+        transform: translateX(0);
+    }
+    50%{
+        transform: translateX(100px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+    
+}
+.back{
+    height: 100vh;
+    width: 100vw;
+    background-image: url("./images/student1.jpg");
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1;
+    position: fixed;
+    top:0;
+    left:0;
+}

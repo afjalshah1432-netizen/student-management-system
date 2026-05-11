@@ -1,0 +1,25 @@
+.fees-container{
+    margin-top: 100px;
+    margin-left: 400px;
+    height: 600px;
+    width: 1000px;
+    background-color: rgb(192, 229, 254);
+    border-radius: 20px;
+    padding: 50px;
+}
+table{
+    width: 100%;
+    text-align: center;
+    text-transform: capitalize;
+    border:1px solid black;
+}
+th{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+}
+td{
+    background-color: white;
+    color: black;
+    padding: 10px;
+}

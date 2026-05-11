@@ -1,0 +1,27 @@
+.feedback-container{
+    height: 600px;
+    width: 1000px;
+    border-radius: 20px;
+    background-color: rgb(179, 191, 244);
+    margin-top: 100px;
+    margin-left: 400px;
+    padding: 50px;
+}
+.feedback-container table{
+    text-align: center;
+    text-transform: capitalize;
+    border: 1px solid black;
+    width: 100%;
+}
+.feedback-container table th{
+    background-color: blue;
+    color:white;
+    padding: 10px;
+    border:none;
+}
+.feedback-container table td{
+    background-color: rgb(250, 237, 237);
+    color:black;
+    padding: 10px;
+    border:none;
+}

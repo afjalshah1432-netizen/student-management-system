@@ -1,0 +1,35 @@
+.home{
+    height: 100vh;
+    width: 100vw;
+    background-color: white;
+}
+.home .top{
+    display: flex;
+    justify-content: center;
+    gap:200px;
+    background-color: rgb(169, 196, 253);
+    align-items: center;
+    padding: 100px;
+}
+.home .top img{
+    height: 400px;
+    width: 400px;
+    border-radius: 20px;
+    transition: 0.6s all ease;
+}
+.home .top img:hover{
+    transform: scale(1.1,1.1);
+    cursor: pointer;
+}
+.home .top .content{
+    width: 700px;
+    text-align: justify;
+}
+.home .top .content h1{
+    text-align: center;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+.two{
+    background-color: rgb(170, 224, 248);
+}

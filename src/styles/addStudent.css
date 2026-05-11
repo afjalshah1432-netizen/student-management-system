@@ -1,0 +1,42 @@
+.student-conatainer{
+    height: auto;
+    width: 800px;
+    background-color: rgb(189, 239, 250);
+    margin-left:450px;
+    margin-top: 100px;
+    border-radius: 25px;
+}
+.add-student{
+    display: flex;
+    flex-direction: column;
+    padding: 60px 100px;
+    
+}
+.add-student h1{
+    text-align: center;
+    text-transform: capitalize;
+}
+.add-student label{
+    text-transform: capitalize;
+}
+.add-student input{
+    height: 35px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}
+.add-student button{
+    background-color: blue;
+    color: white;
+    height: 35px;
+    border-radius: 5px;
+    border:none;
+    text-transform: capitalize;
+}
+.add-student button:hover{
+    background-color: navy;
+    cursor: pointer;
+}   
+.add-student button:active{
+    background-color:blue;
+}
